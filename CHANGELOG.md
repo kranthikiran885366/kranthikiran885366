@@ -1,0 +1,16 @@
+# Profile changelog
+
+## [1.0.0] — 2026-12-04
+
+- Introduced a recruiter-oriented engineering profile.
+- Added seven selected projects with documented scope and limitations.
+- Added a public repository directory; private repositories are excluded.
+- Added a technology overview and maintenance policy.
+
+## Maintenance policy
+
+- Review featured projects and public repository links monthly.
+- Update project status only from repository documentation and verified evidence.
+- Use semantic versioning for this profile: patch for corrections, minor for new sections/projects, major for substantial redesign.
+- Keep private projects, credentials and personal data out of public documentation.
+- Review project dependencies and release notes separately; test upgrades before merging. Never claim a release, certification or successful test without evidence.
