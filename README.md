@@ -1,3 +1,5 @@
+<div align="center">
+
 # Mallela Kranthi Kiran
 
 **Software Developer · AI/ML & MLOps · Cloud & Systems Engineering**
@@ -6,6 +8,8 @@ Computer science undergraduate in India, building full-stack applications, machi
 
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github)](https://github.com/kranthikiran885366?tab=repositories)
 [![Portfolio Project](https://img.shields.io/badge/Portfolio-Builder-2563EB?style=flat-square)](https://github.com/kranthikiran885366/portfolio-app)
+
+</div>
 
 ## Selected engineering projects
 
@@ -18,6 +22,15 @@ Computer science undergraduate in India, building full-stack applications, machi
 | [ML Containerization](https://github.com/kranthikiran885366/ai-ml-projects-docker-kubernetes) | Python, PyTorch, TensorFlow, Docker, Kubernetes | ML deployment experiments |
 | [Vignan Event Booking](https://github.com/kranthikiran885366/vignan-event-booking) | Kotlin, Android, Firebase, Firestore | Campus equipment reservation application |
 | [Portfolio Builder](https://github.com/kranthikiran885366/portfolio-app) | React, Express, MongoDB, Socket.IO | Full-stack web project |
+
+## Project navigation
+
+| Explore | Start here |
+| --- | --- |
+| Secure systems | [SPPIO / ExamOS](https://github.com/kranthikiran885366/EXamos) · [VoxLock](https://github.com/kranthikiran885366/windows-voice-passphrase-biometric-lock) |
+| AI and reproducible ML | [EvalAI Pro](https://github.com/kranthikiran885366/AI-Answer-Sheet-Evaluator) · [MLflow Lab](https://github.com/kranthikiran885366/mlflows-mlops-lab) · [Git & DVC](https://github.com/kranthikiran885366/ml-git-dvc-project) |
+| Full-stack development | [Portfolio Builder](https://github.com/kranthikiran885366/portfolio-app) · [Faculty Dashboard](https://github.com/kranthikiran885366/faculty-dashboard) |
+| Complete collection | [Public repository directory](PROJECTS.md) · [All repositories](https://github.com/kranthikiran885366?tab=repositories) |
 
 ## Technical focus
 
@@ -45,4 +58,4 @@ Computer science undergraduate in India, building full-stack applications, machi
 
 ---
 
-*Profile v1.0.0 · December 2026. Individual project status and release details are maintained in their respective repositories.*
+*Profile v1.1.0 · December 2026. Individual project status and release details are maintained in their respective repositories.*
