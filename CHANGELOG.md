@@ -1,5 +1,11 @@
 # Profile changelog
 
+## [1.1.0] — 2026-12-04
+
+- Refined the profile header and visual hierarchy.
+- Added domain-based project navigation for recruiters and collaborators.
+- Retained documented project limitations and existing public directory.
+
 ## [1.0.0] — 2026-12-04
 
 - Introduced a recruiter-oriented engineering profile.
