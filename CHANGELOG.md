@@ -1,5 +1,11 @@
 # Profile changelog
 
+## [1.2.0] — 2026-12-04
+
+- Added categorized technology-stack badges to the public profile.
+- Reviewed repository README coverage and refreshed project documentation where changes were supported by existing documentation or source layout.
+- Preserved private repository visibility; documentation changes do not imply new software releases.
+
 ## [1.1.0] — 2026-12-04
 
 - Refined the profile header and visual hierarchy.
